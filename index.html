@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dalla Imports | Home</title>
+    <meta name="description" content="Dalla Imports - As melhores camisas de time com qualidade premium.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="Dalla Imports Logo" style="height: 50px;">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <button aria-label="Pesquisar">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" x1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button aria-label="Carrinho">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-image-wrapper">
+                    <img src="hero.png" alt="Destaque Dalla Imports" id="hero-img">
+                </div>
+                <div class="hero-content">
+                    <h2>QUALIDADE PREMIUM</h2>
+                    <p>As camisas dos maiores clubes do mundo estão aqui.</p>
+                    <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalog">
+            <div class="container">
+                <div class="section-header">
+                    <h3>Explore por Ligas</h3>
+                    <div class="filters">
+                        <button class="filter-btn active" data-filter="all">Todas</button>
+                        <button class="filter-btn" data-filter="BRASILEIRÃO 🇧🇷">Brasileirão</button>
+                        <button class="filter-btn" data-filter="Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿">Premier League</button>
+                        <button class="filter-btn" data-filter="LA LIGA 🇪🇸">La Liga</button>
+                        <button class="filter-btn" data-filter="SÉRIE A 🇮🇹">Série A</button>
+                        <button class="filter-btn" data-filter="BUNDESLIGA 🇩🇪">Bundesliga</button>
+                        <button class="filter-btn" data-filter="LIGUE 1 🇫🇷">Ligue 1</button>
+                        <button class="filter-btn" data-filter="SELEÇÕES 🗺">Seleções</button>
+                        <button class="filter-btn" data-filter="OUTRAS LIGAS 🌏">Outras</button>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <!-- Os produtos serão gerados aqui via JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Site feito por <strong>tminds studio</strong></p>
+            <a href="https://instagram.com/tminds.studio" target="_blank" class="instagram-link">@tminds.studio</a>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
